@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2ecdf">
+  <meta name="description" content="ശ്രീലത (കല) & അജിത് കുമാർ — വിവാഹ ക്ഷണം. 2026 ഡിസംബർ 20, കവിയൂർ, തിരുവല്ല.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="മാംഗല്യം — ശ്രീലത (കല) & അജിത് കുമാർ">
+  <meta property="og:description" content="സ്നേഹത്തോടെ ക്ഷണിക്കുന്നു — 2026 ഡിസംബർ 20, ഞാലിയിൽ ഭഗവതി ക്ഷേത്രം, കവിയൂർ.">
+  <meta property="og:image" content="assets/cover-art.png">
+  <title>മാംഗല്യം | ശ്രീലത (കല) & അജിത് കുമാർ</title>
+  <link rel="preload" href="assets/Nupuram-Color.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="invitation.css">
+</head>
+<body>
+  <main class="invitation" id="invitation">
+    <header class="topbar">
+      <a class="wordmark" href="#invitation" aria-label="മാംഗല്യം">മാംഗല്യം</a>
+      <div class="top-actions">
+        <button class="icon-button sound-toggle" type="button" aria-label="സംഗീതം ഓണാക്കുക" title="സംഗീതം">♫</button>
+        <button class="icon-button share-button" type="button" aria-label="ക്ഷണം പങ്കിടുക" title="പങ്കിടുക">↗</button>
+      </div>
+    </header>
+
+    <section class="book-stage" aria-label="വിവാഹ ക്ഷണ പുസ്തകം">
+      <p class="eyebrow stage-hint" id="stageHint">തുറക്കാൻ പുസ്തകത്തിൽ തൊടൂ</p>
+      <div class="book" id="book" data-spread="cover" aria-live="polite">
+        <div class="book-shadow"></div>
+        <article class="cover" id="cover" role="button" tabindex="0" aria-label="ക്ഷണപുസ്തകം തുറക്കുക">
+          <img src="assets/cover-art.png" alt="ഇലകളും പൂക്കളും അലങ്കരിച്ച മാംഗല്യം വിവാഹ ക്ഷണത്തിന്റെ പുറംചട്ട">
+          <span class="cover-open">തുറക്കാൻ തൊടൂ <span aria-hidden="true">⌁</span></span>
+        </article>
+        <div class="spread" id="spread" hidden></div>
+        <div class="turn-sheet" id="turnSheet" aria-hidden="true"></div>
+      </div>
+      <nav class="book-controls" aria-label="പുസ്തക പേജുകൾ">
+        <button class="page-arrow prev" id="prevPage" type="button" aria-label="മുൻ പേജ്" disabled>←</button>
+        <span class="page-count" id="pageCount">കവർ</span>
+        <button class="page-arrow next" id="nextPage" type="button" aria-label="അടുത്ത പേജ്">→</button>
+      </nav>
+      <div class="swipe-note"><span class="swipe-line"></span> പേജുകൾ മറിക്കാൻ സ്വൈപ്പ് ചെയ്യൂ</div>
+    </section>
+
+   
+    <footer>സ്നേഹത്തോടെ  <span></span></footer>
+    <audio id="music" src="assets/wedding-music.mp3" preload="none" loop></audio>
+    <div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="invitation.js" defer></script>
+</body>
+</html>
